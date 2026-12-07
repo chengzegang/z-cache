@@ -1,0 +1,157 @@
+{
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "d6c92e0a6a34ef8e042665c1c66b57c8f9d2e355b8257818d46ec8e433b7add8"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "c0435e05304831a981e3bae668d6341f5809f165ccc9b458850386b16a7bfa7c"
+    },
+    {
+      "path": "LICENSES/Apache-2.0.txt",
+      "sha256": "71b111620fa32c17a80ccd6db2da759d31a591e497d8b5f382174f59d1b59d49"
+    },
+    {
+      "path": "LICENSES/DiT-CC-BY-NC-4.0.txt",
+      "sha256": "7c6858d0e71dc8b858255270ad4b5004e80b5b058bf5bbc408a28430d6ddbf4b"
+    },
+    {
+      "path": "LICENSES/OpenAI-glide-text2im-MIT.txt",
+      "sha256": "86bbb73e855821d7c401912fd4bf82e34313e6e3b6fd6f909f2b6cc9e209a53b"
+    },
+    {
+      "path": "LICENSES/OpenAI-guided-diffusion-MIT.txt",
+      "sha256": "86bbb73e855821d7c401912fd4bf82e34313e6e3b6fd6f909f2b6cc9e209a53b"
+    },
+    {
+      "path": "LICENSES/OpenAI-improved-diffusion-MIT.txt",
+      "sha256": "86bbb73e855821d7c401912fd4bf82e34313e6e3b6fd6f909f2b6cc9e209a53b"
+    },
+    {
+      "path": "LICENSES/TaylorSeer-root-GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "README.md",
+      "sha256": "a352c64d16dd05ad89d2b5e6a0ff95b715a1685c3bcce55149bddce7c461ab72"
+    },
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "sha256": "344baee905131ef88e58aa8c1a76fc39998e94f0afb3ce361483695c38d2194f"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "7bbefb5eea7e975999c41310acfc9c330005ec24357352ca79e52387b9378431"
+    },
+    {
+      "path": "experiments/README.md",
+      "sha256": "f6bd296821fcac25613e8132f3d9affdd97a6bebd660855f313dc1172a6209ce"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "d2f792daf15af66bf23e0d08338f24a534106893e7eb6a3fd7ddc06fc95b36c3"
+    },
+    {
+      "path": "src/zcache_dit/__init__.py",
+      "sha256": "a55fc1f4b482f40e842672aec98c84152e9c2d2703a498097aa76d65889dc99d"
+    },
+    {
+      "path": "src/zcache_dit/__main__.py",
+      "sha256": "ea1b3297d288b5069ca6188fb2067b7d8f46b2413ae51c88608de2c29088305b"
+    },
+    {
+      "path": "src/zcache_dit/cli.py",
+      "sha256": "e4fb37dd8691213792ef45a9281dd27a4e23273f537b1f02d525409fb4a55e5c"
+    },
+    {
+      "path": "src/zcache_dit/config.py",
+      "sha256": "db282af41946347dae963859bd91755c0a2852ee1d3efa9310b8a2d0b38a0caa"
+    },
+    {
+      "path": "src/zcache_dit/flops.py",
+      "sha256": "fc9934e79e70a5fd014610d6826f167f8164e360d78cc89103c61bd194317238"
+    },
+    {
+      "path": "src/zcache_dit/receipts.py",
+      "sha256": "655098dc38d5d7c0b3f873c45d3136fa182139f6aa31bd0bfeb003019ca4b45a"
+    },
+    {
+      "path": "src/zcache_dit/runner.py",
+      "sha256": "e70578c92fb1dc3a8cc6f59ea0a357d538efa073b5ef3fca4630f73254303859"
+    },
+    {
+      "path": "src/zcache_dit/vendor/__init__.py",
+      "sha256": "03afcc5b4264f3ee8fd053c9ee0ef3bd7febf3f7a033fb43cd79f1828a2e6143"
+    },
+    {
+      "path": "src/zcache_dit/vendor/april_schedule.py",
+      "sha256": "479d6b5e47b7096dcd4162497caa82e82a804338e25f426fb7227deba85047b3"
+    },
+    {
+      "path": "src/zcache_dit/vendor/attention.py",
+      "sha256": "b48303e7f1c66bca27102602de8ef7c63f7e17d8de2f3ac47b4346dcd685f93e"
+    },
+    {
+      "path": "src/zcache_dit/vendor/diffusion/__init__.py",
+      "sha256": "439ab02f69041d875db2f41500d4c734b0e40cabef5b1cc023de5feea91a8d7e"
+    },
+    {
+      "path": "src/zcache_dit/vendor/diffusion/diffusion_utils.py",
+      "sha256": "e43fc9aa2ddb52d553b56306bfa389595b9755bc6508bc09f70b51b81efd72dc"
+    },
+    {
+      "path": "src/zcache_dit/vendor/diffusion/gaussian_diffusion.py",
+      "sha256": "1fb68183c9c14d627c616c0d3010705cd6c5d88e0f5a6122ee552d8479c26143"
+    },
+    {
+      "path": "src/zcache_dit/vendor/diffusion/respace.py",
+      "sha256": "cbf2e170918e02606b6bbc3edfd4d20ef62551f7d14809adb0e58216d3c76a9e"
+    },
+    {
+      "path": "src/zcache_dit/vendor/fusion_weights.py",
+      "sha256": "5ae80f1ec9b833e0e27528fc3dba3b073e2eadcd75cf7881467b51e9bff20f38"
+    },
+    {
+      "path": "src/zcache_dit/vendor/models.py",
+      "sha256": "4addc42b357c5092dab736ad99c040fe0a8af1b4d9168a416358b4d3a4613ae2"
+    },
+    {
+      "path": "src/zcache_dit/vendor/taylor_utils.py",
+      "sha256": "7dda0c64a9f363cbf50ccb0bd4d6fe5aca9e291ae3b69ed4a09e223830b652f1"
+    },
+    {
+      "path": "tests/test_april_sampler.py",
+      "sha256": "f456ac7586085bc2aba9119a722829380fbbdb4414c7a6332119330910adb1e6"
+    },
+    {
+      "path": "tests/test_cli.py",
+      "sha256": "50af9be29eaaf11d369cfa474bb0498322f5b6c4ab3483d74c7500488fa2c05f"
+    },
+    {
+      "path": "tests/test_flops.py",
+      "sha256": "daf615bfad1a64839b1089a2d784bc57b4486d040bd29b84a064a09d7bf3d19a"
+    },
+    {
+      "path": "tests/test_observers.py",
+      "sha256": "94ad3c988413d71f4ae7ca584fed4aeb28cd84ebaf88df40deb370634ebe948c"
+    },
+    {
+      "path": "tests/test_runner_contract.py",
+      "sha256": "312f4433d9239adb3022230916f72d01f3409e85d00629c1be3e64ec59336013"
+    },
+    {
+      "path": "tests/test_sampler_contract.py",
+      "sha256": "e69afa14f401413adbc355c6ceebcc9cb2ff9aefcf4a2f3f1df99108756c118e"
+    },
+    {
+      "path": "uv.lock",
+      "sha256": "26c2d29d9028e87f5d674ea5ef3fd51f48fe20baff03065b5e2e953d8c97a3ce"
+    }
+  ],
+  "model": "DiT",
+  "package": "zcache-dit",
+  "repository_release": "0.6.4",
+  "schema": "zcache.model-release.v1",
+  "version": "0.2.3"
+}

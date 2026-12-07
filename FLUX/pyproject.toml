@@ -1,0 +1,59 @@
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "zcache-flux"
+version = "0.3.4"
+description = "Closed-window Z-Cache acceleration for FLUX.1 diffusion inference"
+readme = "README.md"
+requires-python = "==3.12.3"
+# GPLv3 governs the combined distribution. Bundled MIT and Apache notices remain applicable.
+license = "GPL-3.0-only AND MIT AND Apache-2.0"
+license-files = ["LICENSE", "LICENSES/*.txt", "THIRD_PARTY_NOTICES.md"]
+dependencies = ["numpy==1.26.4", "pillow==11.3.0"]
+
+[project.optional-dependencies]
+runtime = [
+  "torch==2.11.0",
+  "diffusers==0.39.0",
+  "transformers==5.6.0",
+  "accelerate==1.13.0",
+  "sentencepiece>=0.2,<0.3",
+  "protobuf>=4.25,<7",
+]
+dev = ["build==1.3.0", "hatchling==1.27.0", "pytest==8.4.2", "ruff==0.16.0"]
+
+[project.scripts]
+zcache = "zcache_flux.cli:main"
+
+[[tool.uv.index]]
+name = "pytorch-cu129"
+url = "https://download.pytorch.org/whl/cu129"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu129" }
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/zcache_flux"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/.gitignore", "/experiments/README.md", "/RELEASE_MANIFEST.json", "/src", "/tests", "/docs", "/README.md", "/LICENSE", "/LICENSES", "/THIRD_PARTY_NOTICES.md", "/SOURCE_MANIFEST.json", "/pyproject.toml", "/uv.lock"]
+
+[tool.hatch.build.targets.wheel.force-include]
+# Keep all three license links relative to the installed copy of the notice.
+LICENSE = "zcache_flux/_licenses/LICENSE"
+LICENSES = "zcache_flux/_licenses/LICENSES"
+"THIRD_PARTY_NOTICES.md" = "zcache_flux/_licenses/THIRD_PARTY_NOTICES.md"
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

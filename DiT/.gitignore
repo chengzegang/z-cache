@@ -1,0 +1,40 @@
+# Isolate environments, model weights and runtime caches from source releases.
+.venv/
+.runtime/
+.python/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Generated runs and verification artifacts are delivered separately.
+outputs/
+validation/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.mp4
+ckpts/
+pretrained_models/
+
+# Local configuration and editor/OS metadata must not enter a public package.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+._*
+.idea/
+.vscode/
+
+# Local model snapshots and per-model experiment evidence.
+models/
+experiments/runs/
+experiments/validation/

@@ -1,0 +1,134 @@
+{
+  "base_repository_release": "0.6.3",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "d6c92e0a6a34ef8e042665c1c66b57c8f9d2e355b8257818d46ec8e433b7add8"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "LICENSES/Apache-2.0.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "LICENSES/MIT-project.txt",
+      "sha256": "c0435e05304831a981e3bae668d6341f5809f165ccc9b458850386b16a7bfa7c"
+    },
+    {
+      "path": "README.md",
+      "sha256": "f08dfc584bf72ea6c23c555a9d629d82679be50cb49348b240983023c81773f8"
+    },
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "sha256": "8f96f6fde5d1b95e9350b6aacc95feffcb654e9310cced62a3882a7b58dd4f7c"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "3c2a2ce217e493c728e91ae2c9738b7a4ce4480c42ab3030e7442a86b2fc30a5"
+    },
+    {
+      "path": "docs/reproducibility.md",
+      "sha256": "a57cef23ffc2bcc265bb0c040db01a65f75c31aa224e369ac087d30fd93b5989"
+    },
+    {
+      "path": "experiments/README.md",
+      "sha256": "ab2ac4d40a71930aa5f6295f167ac9285c3e8d08aeb926014c392111936d107f"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "c5e6df8d6e53599cee6c02f2764f1ec227d97b053345ffd31f4e683e6f69380d"
+    },
+    {
+      "path": "src/zcache_flux/__init__.py",
+      "sha256": "16f57d0a10f60948be88a761f6595081825d71a250b7ffeca5e389b49f22cb5d"
+    },
+    {
+      "path": "src/zcache_flux/__main__.py",
+      "sha256": "f81460cde5d2a92831fd7e14da8fab82889dc6f1965b6393d65b649fb8043491"
+    },
+    {
+      "path": "src/zcache_flux/artifacts.py",
+      "sha256": "6211f91ff228e93a120db37087608231ed239c7972bea5afa60556907bb62636"
+    },
+    {
+      "path": "src/zcache_flux/cli.py",
+      "sha256": "5ae88d78fd35077460624a1c7cb818df716f5138ebb6cfe39958a7bf49e31f7e"
+    },
+    {
+      "path": "src/zcache_flux/diffusers_runtime.py",
+      "sha256": "08fa442ab54c9c66b1b4ede379ba50078696d8988c0a727e58ce3b3fad8a1d42"
+    },
+    {
+      "path": "src/zcache_flux/endpoint.py",
+      "sha256": "e82fbb5c3b595145d8553f36f8b3ee00b6a9be7c2f24da803ac10f0dd5153893"
+    },
+    {
+      "path": "src/zcache_flux/hooks.py",
+      "sha256": "1531791f582e82110194fd459e9693c3b810f23fcb0706cdbf467627ed9232ef"
+    },
+    {
+      "path": "src/zcache_flux/runtime.py",
+      "sha256": "95a1c96234fb94b449e4e94df0310a6993450557bc624fb42182c19e05af3ddf"
+    },
+    {
+      "path": "src/zcache_flux/schedules.py",
+      "sha256": "c0cb99b348a4f12f56e6b743e0300ef7f27b1391edb3399b7af393a9c1f9b615"
+    },
+    {
+      "path": "src/zcache_flux/taylor.py",
+      "sha256": "66a266c8737f93e6a2a8a5dc31f9d3b902b00889fbcc669d6d3854f20fe6e250"
+    },
+    {
+      "path": "src/zcache_flux/types.py",
+      "sha256": "c42226849843048108cfe5b23662c7904cde798aa82e3e3317208b5b116761de"
+    },
+    {
+      "path": "tests/fixtures/golden_flux_contract.json",
+      "sha256": "65c3a8aa3555378ba5533b21a128939541508c8365848a527a985432d1c054ea"
+    },
+    {
+      "path": "tests/test_artifacts.py",
+      "sha256": "b04cf02c88eaf8188e9030b0b2ef1fcdd6dd22a32eefea643c169e961b22fb42"
+    },
+    {
+      "path": "tests/test_cli.py",
+      "sha256": "27bd3fba9a8c3af6efb53cba9bfe49630a886d927d854f9b6aeb065036c8bb4a"
+    },
+    {
+      "path": "tests/test_endpoint.py",
+      "sha256": "0745bced31f1193dd03530a720c81074997fb9ea91784b91778f477c366e7922"
+    },
+    {
+      "path": "tests/test_hooks.py",
+      "sha256": "f395e7d9173e2f5d8e86cadc88542347ee25715ced441d37fb58db41e659b7f4"
+    },
+    {
+      "path": "tests/test_runtime.py",
+      "sha256": "d68143820c701a4492567d8f319051d6432d5a5af80abee4e9e4675a059cccde"
+    },
+    {
+      "path": "tests/test_schedules.py",
+      "sha256": "5108f360837f155266a81afc61d0a5c6b0ba49a5dfb83520dbaaf5dc71592aea"
+    },
+    {
+      "path": "tests/test_taylor.py",
+      "sha256": "3d40f01281ea73f62f6e72b2b411063d9e3994adf3bceb9b93e8ac8ea82cabe1"
+    },
+    {
+      "path": "tests/test_tiny_diffusers_optional.py",
+      "sha256": "838cea40a7b1271d9dc15cfffb02522187adf4925b9b14f1d1ab2b2cdff436b5"
+    },
+    {
+      "path": "uv.lock",
+      "sha256": "5fcab557c81874211e41961305d55b588b02c02a981dea9344afdeca9f49cc8c"
+    }
+  ],
+  "model": "FLUX",
+  "package": "zcache-flux",
+  "repository_release": "0.6.4",
+  "schema": "zcache.model-release.v1",
+  "version": "0.3.4"
+}

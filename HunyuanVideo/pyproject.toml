@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "zcache-hunyuanvideo"
+version = "0.2.1"
+description = "Recovered original 13B HunyuanVideo legacy Z-Cache implementation"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+license = "LicenseRef-HunyuanVideo-Mixed"
+license-files = ["LICENSE.txt", "Notice", "LICENSES/*", "THIRD_PARTY_NOTICES.md"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9", "build>=1.2,<2", "hatchling==1.27.0"]
+
+[project.scripts]
+zcache-hunyuanvideo = "zcache_hunyuanvideo.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/hyvideo", "src/zcache_hunyuanvideo"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"SOURCE_MANIFEST.json" = "zcache_hunyuanvideo/source_manifest.json"
+"requirements-reference.txt" = "zcache_hunyuanvideo/requirements-reference.txt"
+
+[tool.hatch.build.targets.sdist]
+include = ["/.gitignore", "/experiments", "/RELEASE_MANIFEST.json", "/src", "/tests", "/README.md", "/pyproject.toml", "/uv.lock", "/requirements-reference.txt", "/SOURCE_MANIFEST.json", "/THIRD_PARTY_NOTICES.md", "/LICENSE.txt", "/Notice", "/LICENSES"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

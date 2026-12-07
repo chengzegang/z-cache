@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "source_repository": "chengzegang/z-cache-dev",
+  "source_commit": "1c3948f5637da215a3675982da326cd679773b0a",
+  "source_snapshot": "1c3948f-linear-comparison-v2",
+  "scope": "Inference-only DiT. The baseline uses the primary snapshot. Individual entries for the optional April 2025 sampler specify their own commit.",
+  "files": [
+    {
+      "source_path": "DiT/models.py",
+      "path": "src/zcache_dit/vendor/models.py",
+      "original_sha256": "578a537f1bee0da08470ef69548231ac05026215d8143572c059cfb5610693df",
+      "sha256": "4addc42b357c5092dab736ad99c040fe0a8af1b4d9168a416358b4d3a4613ae2",
+      "changes": [
+        "Use package-relative imports."
+      ]
+    },
+    {
+      "source_path": "DiT/attention.py",
+      "path": "src/zcache_dit/vendor/attention.py",
+      "original_sha256": "b48303e7f1c66bca27102602de8ef7c63f7e17d8de2f3ac47b4346dcd685f93e",
+      "sha256": "b48303e7f1c66bca27102602de8ef7c63f7e17d8de2f3ac47b4346dcd685f93e",
+      "changes": []
+    },
+    {
+      "source_path": "DiT/taylor_utils.py",
+      "path": "src/zcache_dit/vendor/taylor_utils.py",
+      "original_sha256": "7dda0c64a9f363cbf50ccb0bd4d6fe5aca9e291ae3b69ed4a09e223830b652f1",
+      "sha256": "7dda0c64a9f363cbf50ccb0bd4d6fe5aca9e291ae3b69ed4a09e223830b652f1",
+      "changes": [],
+      "public_comparison": {
+        "url": "https://github.com/Shenyi-Z/TaylorSeer/blob/19c6783800233df13bf0aa98195fb2ab3df75bf2/TaylorSeer-DiT/taylor_utils/__init__.py",
+        "git_blob": "bc36a5af9c42bf1ec589388d43f7e632547cfc35",
+        "root_license_commit": "f38c742e746c44a18dcf60cac37f8418105ae516",
+        "research_first_commit": "e107fef1ed27e590c39129c2f261a15502090656",
+        "research_exact_file_commit": "047cc755dce7685c4172f492e1687b64d97e0736",
+        "scope": "Both docstrings match the public DiT version. The direct import and any additional grant are unrecorded."
+      }
+    },
+    {
+      "source_path": "DiT/diffusion/__init__.py",
+      "path": "src/zcache_dit/vendor/diffusion/__init__.py",
+      "original_sha256": "439ab02f69041d875db2f41500d4c734b0e40cabef5b1cc023de5feea91a8d7e",
+      "sha256": "439ab02f69041d875db2f41500d4c734b0e40cabef5b1cc023de5feea91a8d7e",
+      "changes": []
+    },
+    {
+      "source_path": "DiT/diffusion/gaussian_diffusion.py",
+      "path": "src/zcache_dit/vendor/diffusion/gaussian_diffusion.py",
+      "original_sha256": "c3e23f8b0153a1869a1b1c4713454b1e14e65ead5e63ba6fee0d41487331687c",
+      "sha256": "1fb68183c9c14d627c616c0d3010705cd6c5d88e0f5a6122ee552d8479c26143",
+      "changes": [
+        "Use package-relative imports.",
+        "Add an opt-in terminal FULL update for cached samplers and retain their historical default."
+      ]
+    },
+    {
+      "source_path": "DiT/diffusion/diffusion_utils.py",
+      "path": "src/zcache_dit/vendor/diffusion/diffusion_utils.py",
+      "original_sha256": "e43fc9aa2ddb52d553b56306bfa389595b9755bc6508bc09f70b51b81efd72dc",
+      "sha256": "e43fc9aa2ddb52d553b56306bfa389595b9755bc6508bc09f70b51b81efd72dc",
+      "changes": []
+    },
+    {
+      "source_path": "DiT/diffusion/respace.py",
+      "path": "src/zcache_dit/vendor/diffusion/respace.py",
+      "original_sha256": "cbf2e170918e02606b6bbc3edfd4d20ef62551f7d14809adb0e58216d3c76a9e",
+      "sha256": "cbf2e170918e02606b6bbc3edfd4d20ef62551f7d14809adb0e58216d3c76a9e",
+      "changes": []
+    },
+    {
+      "source_path": "DiT/LICENSE.txt",
+      "path": "LICENSES/DiT-CC-BY-NC-4.0.txt",
+      "original_sha256": "7c6858d0e71dc8b858255270ad4b5004e80b5b058bf5bbc408a28430d6ddbf4b",
+      "sha256": "7c6858d0e71dc8b858255270ad4b5004e80b5b058bf5bbc408a28430d6ddbf4b",
+      "changes": []
+    },
+    {
+      "source_path": "zcache_fusion/weights.py",
+      "path": "src/zcache_dit/vendor/fusion_weights.py",
+      "original_sha256": "2be6e39ff3cfdbe0dec89eaec37d1e5e1a1b9f4feb9f17e2dadcb197aca23518",
+      "sha256": "5ae80f1ec9b833e0e27528fc3dba3b073e2eadcd75cf7881467b51e9bff20f38",
+      "changes": [
+        "Rename the linear fusion mode label; preserve the exact fusion arithmetic."
+      ]
+    },
+    {
+      "source_commit": "f050dde315277823d80acfcb60119c3e5a387f62",
+      "source_path": "DiT/diffusion/gaussian_diffusion.py",
+      "original_sha256": "b43e7d3691214de1759c3985a4a25d1eb543b4334cabb1f5fc00d9e1f25d4530",
+      "path": "src/zcache_dit/vendor/april_schedule.py",
+      "sha256": "479d6b5e47b7096dcd4162497caa82e82a804338e25f426fb7227deba85047b3",
+      "additional_sources": [
+        {
+          "source_commit": "f050dde315277823d80acfcb60119c3e5a387f62",
+          "source_path": "DiT/models.py",
+          "original_sha256": "616db4281edf04d58af113276ea8c3fee4cffffbf625f96b607727eb5c34fc5e"
+        }
+      ],
+      "changes": [
+        "Adapt the historical progressive Z-Cache loop for zero inversion steps and the shared release DiT blocks.",
+        "Expose the historical schedule as a Z-Cache option and honor the optional final full update."
+      ]
+    }
+  ],
+  "upstream_license_files": [
+    {
+      "path": "LICENSES/Apache-2.0.txt",
+      "source_url": "https://raw.githubusercontent.com/huggingface/pytorch-image-models/main/LICENSE",
+      "sha256": "71b111620fa32c17a80ccd6db2da759d31a591e497d8b5f382174f59d1b59d49"
+    },
+    {
+      "path": "LICENSES/OpenAI-guided-diffusion-MIT.txt",
+      "source_url": "https://raw.githubusercontent.com/openai/guided-diffusion/main/LICENSE",
+      "sha256": "86bbb73e855821d7c401912fd4bf82e34313e6e3b6fd6f909f2b6cc9e209a53b"
+    },
+    {
+      "path": "LICENSES/OpenAI-improved-diffusion-MIT.txt",
+      "source_url": "https://raw.githubusercontent.com/openai/improved-diffusion/main/LICENSE",
+      "sha256": "86bbb73e855821d7c401912fd4bf82e34313e6e3b6fd6f909f2b6cc9e209a53b"
+    },
+    {
+      "path": "LICENSES/OpenAI-glide-text2im-MIT.txt",
+      "source_url": "https://raw.githubusercontent.com/openai/glide-text2im/main/LICENSE",
+      "sha256": "86bbb73e855821d7c401912fd4bf82e34313e6e3b6fd6f909f2b6cc9e209a53b"
+    },
+    {
+      "path": "LICENSES/TaylorSeer-root-GPL-3.0.txt",
+      "source_url": "https://raw.githubusercontent.com/Shenyi-Z/TaylorSeer/f38c742e746c44a18dcf60cac37f8418105ae516/LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    }
+  ],
+  "release_authored_files": [
+    {
+      "path": "LICENSE",
+      "sha256": "c0435e05304831a981e3bae668d6341f5809f165ccc9b458850386b16a7bfa7c",
+      "origin": "Z-Cache release packaging",
+      "changes": [
+        "New release interface, documentation, or validation; not a frozen algorithm source."
+      ]
+    },
+    {
+      "path": "README.md",
+      "sha256": "a352c64d16dd05ad89d2b5e6a0ff95b715a1685c3bcce55149bddce7c461ab72",
+      "origin": "Z-Cache release packaging",
+      "changes": [
+        "New release interface, documentation, or validation; not a frozen algorithm source.",
+        "Document the optional April 2025 schedule and its provenance.",
+        "Update the 0.2.3 distribution identifier or Taylor license documentation."
+      ]
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "7bbefb5eea7e975999c41310acfc9c330005ec24357352ca79e52387b9378431",
+      "origin": "Z-Cache release packaging",
+      "changes": [
+        "New release interface, documentation, or validation; not a frozen algorithm source.",
+        "Document the optional April 2025 schedule and its provenance.",
+        "Update the 0.2.3 distribution identifier or Taylor license documentation."
+      ]
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "d2f792daf15af66bf23e0d08338f24a534106893e7eb6a3fd7ddc06fc95b36c3",
+      "origin": "Z-Cache release packaging",
+      "changes": [
+        "New release interface, documentation, or validation; not a frozen algorithm source.",
+        "Update the 0.2.3 distribution identifier or Taylor license documentation."
+      ]
+    },
+    {
+      "path": "src/zcache_dit/__init__.py",
+      "sha256": "a55fc1f4b482f40e842672aec98c84152e9c2d2703a498097aa76d65889dc99d",
+      "origin": "Z-Cache release packaging",
+      "changes": [
+        "New release interface, documentation, or validation; not a frozen algorithm source.",
+        "Update the 0.2.3 distribution identifier or Taylor license documentation."
+      ]
+    },
+    {
+      "path": "src/zcache_dit/__main__.py",
+      "sha256": "ea1b3297d288b5069ca6188fb2067b7d8f46b2413ae51c88608de2c29088305b",
+      "origin": "Z-Cache release packaging",
+      "changes": [
+        "New release interface, documentation, or validation; not a frozen algorithm source."
+      ]
+    },
+    {
+      "path": "src/zcache_dit/cli.py",
+      "sha256": "e4fb37dd8691213792ef45a9281dd27a4e23273f537b1f02d525409fb4a55e5c",
+      "origin": "Z-Cache release packaging",
+      "changes": [
+        "New release interface, documentation, or validation; not a frozen algorithm source.",
+        "Expose all four existing vendor fusion policies through sample/compare, forward the selected policy to the native sampler and record it in results.",
+        "Expose and record the terminal FULL policy for cached samplers.",
+        "Support the April 2025 Z-Cache schedule and record its effective configuration."
+      ]
+    },
+    {
+      "path": "src/zcache_dit/receipts.py",
+      "sha256": "655098dc38d5d7c0b3f873c45d3136fa182139f6aa31bd0bfeb003019ca4b45a",
+      "origin": "Z-Cache release packaging",
+      "changes": [
+        "New release interface, documentation, or validation; not a frozen algorithm source."
+      ]
+    },
+    {
+      "path": "src/zcache_dit/runner.py",
+      "sha256": "e70578c92fb1dc3a8cc6f59ea0a357d538efa073b5ef3fca4630f73254303859",
+      "origin": "Z-Cache release packaging",
+      "changes": [
+        "New release interface, documentation, or validation; not a frozen algorithm source.",
+        "Expose all four existing vendor fusion policies through sample/compare, forward the selected policy to the native sampler and record it in results.",
+        "Expose and record the terminal FULL policy for cached samplers.",
+        "Support the April 2025 Z-Cache schedule and record its effective configuration."
+      ]
+    },
+    {
+      "path": "src/zcache_dit/vendor/__init__.py",
+      "sha256": "03afcc5b4264f3ee8fd053c9ee0ef3bd7febf3f7a033fb43cd79f1828a2e6143",
+      "origin": "Z-Cache release packaging",
+      "changes": [
+        "New release interface, documentation, or validation; not a frozen algorithm source."
+      ]
+    },
+    {
+      "path": "tests/test_cli.py",
+      "sha256": "50af9be29eaaf11d369cfa474bb0498322f5b6c4ab3483d74c7500488fa2c05f",
+      "origin": "Z-Cache release packaging",
+      "changes": [
+        "New release interface, documentation, or validation; not a frozen algorithm source.",
+        "Check terminal FULL selection and default compatibility.",
+        "Verify schedule selection and execution through the public package."
+      ]
+    },
+    {
+      "path": "tests/test_observers.py",
+      "sha256": "94ad3c988413d71f4ae7ca584fed4aeb28cd84ebaf88df40deb370634ebe948c",
+      "origin": "Z-Cache release packaging",
+      "changes": [
+        "New release interface, documentation, or validation; not a frozen algorithm source."
+      ]
+    },
+    {
+      "path": "tests/test_runner_contract.py",
+      "origin": "Z-Cache release packaging",
+      "changes": [
+        "Verify public fusion selection through the actual runner and output receipts with CPU test doubles.",
+        "Check terminal FULL selection and default compatibility.",
+        "Verify schedule selection and execution through the public package."
+      ],
+      "sha256": "312f4433d9239adb3022230916f72d01f3409e85d00629c1be3e64ec59336013"
+    },
+    {
+      "path": "tests/test_sampler_contract.py",
+      "sha256": "e69afa14f401413adbc355c6ceebcc9cb2ff9aefcf4a2f3f1df99108756c118e",
+      "origin": "Z-Cache release packaging",
+      "changes": [
+        "New release interface, documentation, or validation; not a frozen algorithm source.",
+        "Resolve sampler source from the imported package to validate installed wheels outside the source tree.",
+        "Check terminal FULL selection and default compatibility."
+      ]
+    },
+    {
+      "path": "tests/test_april_sampler.py",
+      "origin": "Z-Cache release validation",
+      "changes": [
+        "Test the April 2025 sampler against audited schedules."
+      ],
+      "sha256": "f456ac7586085bc2aba9119a722829380fbbdb4414c7a6332119330910adb1e6"
+    },
+    {
+      "path": "tests/test_flops.py",
+      "origin": "Z-Cache release validation",
+      "changes": [
+        "Test the April 2025 sampler against audited schedules."
+      ],
+      "sha256": "daf615bfad1a64839b1089a2d784bc57b4486d040bd29b84a064a09d7bf3d19a"
+    },
+    {
+      "path": "src/zcache_dit/config.py",
+      "origin": "Z-Cache release packaging",
+      "changes": [
+        "Resolve effective schedule and method settings for the public sampler."
+      ],
+      "sha256": "db282af41946347dae963859bd91755c0a2852ee1d3efa9310b8a2d0b38a0caa"
+    },
+    {
+      "path": "src/zcache_dit/flops.py",
+      "origin": "Z-Cache release packaging",
+      "changes": [
+        "Estimate DiT-XL/2 block FLOPs from observed model calls."
+      ],
+      "sha256": "fc9934e79e70a5fd014610d6826f167f8164e360d78cc89103c61bd194317238"
+    }
+  ],
+  "hash_semantics": {
+    "files.original_sha256": "Frozen original research-source hashes; never refreshed.",
+    "files.sha256": "Current imported vendor source hashes.",
+    "release_authored_files.sha256": "Current release-authored file hashes; RELEASE_MANIFEST covers every packaged file."
+  }
+}

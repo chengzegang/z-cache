@@ -1,0 +1,432 @@
+{
+  "schema_version": 1,
+  "import_commit": "4b079fce583d78038195a01c5526418c41cccf58",
+  "source_tree": "9d565af891d3f64b426b5ab40b9de737a08fea95",
+  "upstream_repository": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+  "upstream_revision": null,
+  "upstream_revision_status": "Unknown for the recovered modified source; current upstream main is not a historical pin.",
+  "files": [
+    {
+      "path": "src/hyvideo/__init__.py",
+      "source_path": "HunyuanVideo/hyvideo/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "imported_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/hyvideo/config.py",
+      "source_path": "HunyuanVideo/hyvideo/config.py",
+      "original_sha256": "3ad1b39ce133493d99032fd5fa42b0e77550d705a0935aefeb54055a3198df19",
+      "imported_sha256": "4e91e6ffbe0cdd9d2e9b3a7ba48ed801ddbbb16474667be1dc32b8c5ff10e096"
+    },
+    {
+      "path": "src/hyvideo/constants.py",
+      "source_path": "HunyuanVideo/hyvideo/constants.py",
+      "original_sha256": "f04f6e844c7694ee5ae8901f544b6417c60f37e23f5082111826bf7684459438",
+      "imported_sha256": "b7dfddbb095ef45f0df46a3736415d0555a295874c07f28c1a1c918e70ea5bbb"
+    },
+    {
+      "path": "src/hyvideo/diffusion/__init__.py",
+      "source_path": "HunyuanVideo/hyvideo/diffusion/__init__.py",
+      "original_sha256": "df19f6bed5f093702bd08db4b190590d9ec1a203bd9356cca5bda41763f5b61c",
+      "imported_sha256": "df19f6bed5f093702bd08db4b190590d9ec1a203bd9356cca5bda41763f5b61c"
+    },
+    {
+      "path": "src/hyvideo/diffusion/pipelines/__init__.py",
+      "source_path": "HunyuanVideo/hyvideo/diffusion/pipelines/__init__.py",
+      "original_sha256": "96bc0a7cf6c4f50dc58d8cf48aace247dcec03cece554b204cbf7ae599a6557e",
+      "imported_sha256": "96bc0a7cf6c4f50dc58d8cf48aace247dcec03cece554b204cbf7ae599a6557e"
+    },
+    {
+      "path": "src/hyvideo/diffusion/pipelines/pipeline_hunyuan_video.py",
+      "source_path": "HunyuanVideo/hyvideo/diffusion/pipelines/pipeline_hunyuan_video.py",
+      "original_sha256": "dc99ad3594e1a0478237e7e1496a75d03ff2388c8c054c0c175d93039ca603be",
+      "imported_sha256": "d595122de05bdda446b8a3c65c2357ade0f96c96e60bd2c79e5237ba2b3bceb5"
+    },
+    {
+      "path": "src/hyvideo/diffusion/schedulers/__init__.py",
+      "source_path": "HunyuanVideo/hyvideo/diffusion/schedulers/__init__.py",
+      "original_sha256": "ac8ac01ae2bba3cdab3bc369607713a33ecb0f14cb8ea2b99b892b5ab60ca1b2",
+      "imported_sha256": "ac8ac01ae2bba3cdab3bc369607713a33ecb0f14cb8ea2b99b892b5ab60ca1b2"
+    },
+    {
+      "path": "src/hyvideo/diffusion/schedulers/scheduling_flow_match_discrete.py",
+      "source_path": "HunyuanVideo/hyvideo/diffusion/schedulers/scheduling_flow_match_discrete.py",
+      "original_sha256": "7239a222206692444715c87553c5a607bf5efc7d572daf60d64eb50914c12c99",
+      "imported_sha256": "130e96c04f283645c0dc6e6c5d26678f28d997ee0b1c383bfd1ec091e08732d8"
+    },
+    {
+      "path": "src/hyvideo/inference.py",
+      "source_path": "HunyuanVideo/hyvideo/inference.py",
+      "original_sha256": "9ea8ee9ede1934f07713263a60776dfa5d83218ae61550efe81bf0a39061917b",
+      "imported_sha256": "0033e048c84097003aa50eb1604f15bf5abcd53784cbaabe7cd80aa92c48e2ca"
+    },
+    {
+      "path": "src/hyvideo/modules/__init__.py",
+      "source_path": "HunyuanVideo/hyvideo/modules/__init__.py",
+      "original_sha256": "2b29912a7c1981904c7e73b6cec5ff16c7a76a5c6554b66ef4b71d1d88ab4ff8",
+      "imported_sha256": "2b29912a7c1981904c7e73b6cec5ff16c7a76a5c6554b66ef4b71d1d88ab4ff8"
+    },
+    {
+      "path": "src/hyvideo/modules/activation_layers.py",
+      "source_path": "HunyuanVideo/hyvideo/modules/activation_layers.py",
+      "original_sha256": "1e509b5e5f9527d199d6f0206f452e56fdb1bd25ce3ccc06fb47f3a16060ca39",
+      "imported_sha256": "1e509b5e5f9527d199d6f0206f452e56fdb1bd25ce3ccc06fb47f3a16060ca39"
+    },
+    {
+      "path": "src/hyvideo/modules/attenion.py",
+      "source_path": "HunyuanVideo/hyvideo/modules/attenion.py",
+      "original_sha256": "24031b0c1e7e98e2c2a63243caca85f7c4aef121b40dc7003bd07ae8736ab909",
+      "imported_sha256": "89e4d3c32252b768e721c5dda2eef5d136bb564e31f09b90a45549d1ecbf7087"
+    },
+    {
+      "path": "src/hyvideo/modules/embed_layers.py",
+      "source_path": "HunyuanVideo/hyvideo/modules/embed_layers.py",
+      "original_sha256": "24b21979b6e715adcbe7bfadf0bb6fdb30d8c999f41bc9364939e0e5c9c3913a",
+      "imported_sha256": "d08a50a02399209ce5ee3c6069c93d04fcbc47aa7a3cd36b9c61a3560e0c947a"
+    },
+    {
+      "path": "src/hyvideo/modules/fp8_optimization.py",
+      "source_path": "HunyuanVideo/hyvideo/modules/fp8_optimization.py",
+      "original_sha256": "0366e0ce92ef861be9f86b1bb17a2aa245f6c04202d0d55158bdb3c772b71c66",
+      "imported_sha256": "531878b807ef68a4b56b6f199c97de39deb07e6190f4cc3c87e0e5d9988b1c53"
+    },
+    {
+      "path": "src/hyvideo/modules/mlp_layers.py",
+      "source_path": "HunyuanVideo/hyvideo/modules/mlp_layers.py",
+      "original_sha256": "1bdc0d3810b2b24166c7b38794566e422901f6f19e853b6a2a92c334f98e82c3",
+      "imported_sha256": "b63420472322105598cc9d9aa10914d55e09ab97814d51d0790da41d737c0ba1"
+    },
+    {
+      "path": "src/hyvideo/modules/models.py",
+      "source_path": "HunyuanVideo/hyvideo/modules/models.py",
+      "original_sha256": "3572cb3ae95c982f5303c54df1c6f13347922fbd6c280993878c51a6038b987c",
+      "imported_sha256": "b28067b56b10cf9bb7f2a08be653e07696c15b1d7b664b61144d7bbcb235c2c9"
+    },
+    {
+      "path": "src/hyvideo/modules/modulate_layers.py",
+      "source_path": "HunyuanVideo/hyvideo/modules/modulate_layers.py",
+      "original_sha256": "f298b7786c1a00fdc7dfc8a6c220f9b9802c47d37005267fc31770d3df02a76a",
+      "imported_sha256": "a3802d9cf039129af8114a842dd2af9fc43dc7952652e2d292016c66f7b0e800"
+    },
+    {
+      "path": "src/hyvideo/modules/norm_layers.py",
+      "source_path": "HunyuanVideo/hyvideo/modules/norm_layers.py",
+      "original_sha256": "e43953e83626d8372949fb272c3a1b2eee1bb000263fae5c18a3c107a72b6be8",
+      "imported_sha256": "e43953e83626d8372949fb272c3a1b2eee1bb000263fae5c18a3c107a72b6be8"
+    },
+    {
+      "path": "src/hyvideo/modules/posemb_layers.py",
+      "source_path": "HunyuanVideo/hyvideo/modules/posemb_layers.py",
+      "original_sha256": "c452ba552fb4b4d3d79f6d87378cd1aa3ea16ada437cba7b84d6e13495d79b73",
+      "imported_sha256": "b8618a6754ed672362e1e08383f99bcfb93c2bc34796a5115ebf078238e4b6bb"
+    },
+    {
+      "path": "src/hyvideo/modules/taylor_utils.py",
+      "source_path": "HunyuanVideo/hyvideo/modules/taylor_utils.py",
+      "original_sha256": "7734b618255afa22a2792fef0312dd238eb46226e21a4370c72795b4599a0373",
+      "imported_sha256": "30777ca0529a06977831c3fd189b66e56f7f09a39205ff90b0ce733a9a6ed161"
+    },
+    {
+      "path": "src/hyvideo/modules/token_refiner.py",
+      "source_path": "HunyuanVideo/hyvideo/modules/token_refiner.py",
+      "original_sha256": "6b7b2bf5da90a188d4027b886666bf5d352f4a719701737161b20b5ec8eb101f",
+      "imported_sha256": "7bebc09416e6bfd520639deeba3028f94461f80e0f715e554a2364f6469d254c"
+    },
+    {
+      "path": "src/hyvideo/text_encoder/__init__.py",
+      "source_path": "HunyuanVideo/hyvideo/text_encoder/__init__.py",
+      "original_sha256": "fa6c1d9b786f675ac4ad8de2ff4103de2ada177c87f15e1bb681ee18f119fc43",
+      "imported_sha256": "d3f4bebac6c696ade803b9756e1410fa04b3f6ee5fafff64760d7a3109912263"
+    },
+    {
+      "path": "src/hyvideo/utils/__init__.py",
+      "source_path": "HunyuanVideo/hyvideo/utils/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "imported_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/hyvideo/utils/data_utils.py",
+      "source_path": "HunyuanVideo/hyvideo/utils/data_utils.py",
+      "original_sha256": "d0ac181d117385f9cd599b8514db56ccc19db8763677d3f87d9f0d18995ff8d5",
+      "imported_sha256": "d0ac181d117385f9cd599b8514db56ccc19db8763677d3f87d9f0d18995ff8d5"
+    },
+    {
+      "path": "src/hyvideo/utils/file_utils.py",
+      "source_path": "HunyuanVideo/hyvideo/utils/file_utils.py",
+      "original_sha256": "35be5996519e7f141ac22e1af7860a4ef6a977566f70d63028dba0ddaf324cf3",
+      "imported_sha256": "d946926d6eb5658f92bed5543e51c1f09e3974f336e1228db04334a3fbcbbec3"
+    },
+    {
+      "path": "src/hyvideo/utils/helpers.py",
+      "source_path": "HunyuanVideo/hyvideo/utils/helpers.py",
+      "original_sha256": "a0586c37b515bd3834491b352cdd7ea607ecfbc64efc7ea836bb3201419c5f6e",
+      "imported_sha256": "5a5df034b71327fa9a7f251b1e08686dfe03af35cee1d1d3f63a57fa6c94c92b"
+    },
+    {
+      "path": "src/hyvideo/utils/preprocess_text_encoder_tokenizer_utils.py",
+      "source_path": "HunyuanVideo/hyvideo/utils/preprocess_text_encoder_tokenizer_utils.py",
+      "original_sha256": "d71de9ce4893a7fa811f57442934c77d96df06f985e69dd665ba0205420d0d8d",
+      "imported_sha256": "bbd08b93097d863762ba4a50ff03b418d70c6de746cc5ac596f711dbe40d2ffa"
+    },
+    {
+      "path": "src/hyvideo/vae/__init__.py",
+      "source_path": "HunyuanVideo/hyvideo/vae/__init__.py",
+      "original_sha256": "884a609d4d8a9e708224b0901c16b1c8c9aa8d60e56fd1277690dd5df7e6b568",
+      "imported_sha256": "bdd8a88aa5d1b7ef38d3dd5b342075878d6b5ad8b81f8df62caa197e135e30c0"
+    },
+    {
+      "path": "src/hyvideo/vae/autoencoder_kl_causal_3d.py",
+      "source_path": "HunyuanVideo/hyvideo/vae/autoencoder_kl_causal_3d.py",
+      "original_sha256": "af4677ca649356f07ea4b95032d795a4e64a43568649844b161280b1d4b66480",
+      "imported_sha256": "1c97d2c50d2ffd6f28e59829042fe3b0b9cbd9bf99c05bfc8ac5bbcf43d3100e"
+    },
+    {
+      "path": "src/hyvideo/vae/unet_causal_3d_blocks.py",
+      "source_path": "HunyuanVideo/hyvideo/vae/unet_causal_3d_blocks.py",
+      "original_sha256": "3d629dc51908ae1a8a541469c26f840bb7c299cab27c140a52f3e6caca310d48",
+      "imported_sha256": "e212c4175817ddb394eb45b49b02186382f70af4d372173bef2f89b41ebb40a4"
+    },
+    {
+      "path": "src/hyvideo/vae/vae.py",
+      "source_path": "HunyuanVideo/hyvideo/vae/vae.py",
+      "original_sha256": "b0a6cb0344ef42760b35cae5af57ba9022631a55ec52108d660edd8ebe293461",
+      "imported_sha256": "3398ac62d8a88d3594e354b169bcde0abe08e3a57fddb3ab0e4ecae24a6dd220"
+    },
+    {
+      "path": "LICENSE.txt",
+      "source_path": "HunyuanVideo/LICENSE.txt",
+      "original_sha256": "860d4bf5d8a95634e1c6c0476378a3f8af70850554ee1e3e02b1e5527e2c4ada",
+      "imported_sha256": "860d4bf5d8a95634e1c6c0476378a3f8af70850554ee1e3e02b1e5527e2c4ada"
+    },
+    {
+      "path": "Notice",
+      "source_path": "HunyuanVideo/Notice",
+      "original_sha256": "6f7d8a47d6a713f0a1f88841520a9f55b431c422a52d83962695883ae2fe8008",
+      "imported_sha256": "f76c920d1769d951112e221020ff06dfaf973f189f231240c70fdebf549786fc"
+    }
+  ],
+  "modifications": [
+    {
+      "path": "src/hyvideo/inference.py",
+      "description": "Validate and forward an explicit fusion_weight policy, defaulting to linear, to the native pipeline."
+    },
+    {
+      "path": "src/hyvideo/diffusion/pipelines/pipeline_hunyuan_video.py",
+      "description": "Retain modification notices and lazy optional calflops import. Replace logarithmic replay and closing-update weights with an explicit per-call policy. Record that policy in the fresh cache. Preserve the native schedule, tail handling, Taylor prediction and gated feature-blending order."
+    },
+    {
+      "path": "src/zcache_hunyuanvideo/fusion_weights.py",
+      "description": "New self-contained MIT policy helper: linear, remainder-ratio, variance-optimal and order-aware jet-smoothstep, following the DiT policy definitions. No runtime import of another model project."
+    },
+    {
+      "path": "Notice",
+      "description": "Retain the complete upstream Notice and append the distribution statement required in this named file by Tencent section 3(d)."
+    }
+  ],
+  "hash_semantics": "original_sha256 identifies the recovered input. imported_sha256 identifies bytes in the current package and includes added file-level notices. The native-module comparison records the preceding 0.2.0 file hashes separately.",
+  "tencent_reference_comparison": {
+    "commit": "b90511ff6bc27cf9ad8dde92a9cae7e1b14f1fe0",
+    "same_paths": 55,
+    "byte_identical_files": 54,
+    "different_file": "hyvideo/diffusion/pipelines/pipeline_hunyuan_video.py",
+    "scope": "Comparison to April 30 research source before Taylor additions, not an identified original checkout.",
+    "native_module_comparison": [
+      {
+        "path": "src/hyvideo/__init__.py",
+        "reference_git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "research_release_0_2_0_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "research_relation": "Byte-identical to the comparison revision."
+      },
+      {
+        "path": "src/hyvideo/config.py",
+        "reference_git_blob": "a4f2cb4d8ce69071d73ef79856116996656f0c31",
+        "research_release_0_2_0_sha256": "3ad1b39ce133493d99032fd5fa42b0e77550d705a0935aefeb54055a3198df19",
+        "research_relation": "Changes include the network, extra-model and inference argument definitions."
+      },
+      {
+        "path": "src/hyvideo/constants.py",
+        "reference_git_blob": "18cab10953f3d251957f2753edb2fed64e0c6a4a",
+        "research_release_0_2_0_sha256": "f04f6e844c7694ee5ae8901f544b6417c60f37e23f5082111826bf7684459438",
+        "research_relation": "Different bytes; identical Python syntax tree."
+      },
+      {
+        "path": "src/hyvideo/diffusion/__init__.py",
+        "reference_git_blob": "2141aa3dccb5a6b231bf2f3ae6ab864152ffc3ec",
+        "research_release_0_2_0_sha256": "df19f6bed5f093702bd08db4b190590d9ec1a203bd9356cca5bda41763f5b61c",
+        "research_relation": "Byte-identical to the comparison revision."
+      },
+      {
+        "path": "src/hyvideo/diffusion/pipelines/__init__.py",
+        "reference_git_blob": "e44cb6196fe7f6a7fa821b2bebddf8d1117521fc",
+        "research_release_0_2_0_sha256": "96bc0a7cf6c4f50dc58d8cf48aace247dcec03cece554b204cbf7ae599a6557e",
+        "research_relation": "Byte-identical to the comparison revision."
+      },
+      {
+        "path": "src/hyvideo/diffusion/pipelines/pipeline_hunyuan_video.py",
+        "reference_git_blob": "c1293161e13a47ae7dcedfef2c55e3baefc655f4",
+        "research_release_0_2_0_sha256": "d595122de05bdda446b8a3c65c2357ade0f96c96e60bd2c79e5237ba2b3bceb5",
+        "research_relation": "Modified implementation with a pre-existing Z-Cache change notice."
+      },
+      {
+        "path": "src/hyvideo/diffusion/schedulers/__init__.py",
+        "reference_git_blob": "14f2ba33feb0a1a802a9a86818781a2a15140bd6",
+        "research_release_0_2_0_sha256": "ac8ac01ae2bba3cdab3bc369607713a33ecb0f14cb8ea2b99b892b5ab60ca1b2",
+        "research_relation": "Byte-identical to the comparison revision."
+      },
+      {
+        "path": "src/hyvideo/diffusion/schedulers/scheduling_flow_match_discrete.py",
+        "reference_git_blob": "c507ec4eb050463188e250c20aec8d1fde2c4a5d",
+        "research_release_0_2_0_sha256": "7239a222206692444715c87553c5a607bf5efc7d572daf60d64eb50914c12c99",
+        "research_relation": "Changes include the FlowMatchDiscreteScheduler.step implementation."
+      },
+      {
+        "path": "src/hyvideo/inference.py",
+        "reference_git_blob": "636b37fc96b1163b2519b03195ca536ecdee3163",
+        "research_release_0_2_0_sha256": "0033e048c84097003aa50eb1604f15bf5abcd53784cbaabe7cd80aa92c48e2ca",
+        "research_relation": "Modified implementation with a pre-existing Z-Cache change notice."
+      },
+      {
+        "path": "src/hyvideo/modules/__init__.py",
+        "reference_git_blob": "2ebe2c3ed5ceb92a380f17d8a91aa2fa08798c50",
+        "research_release_0_2_0_sha256": "2b29912a7c1981904c7e73b6cec5ff16c7a76a5c6554b66ef4b71d1d88ab4ff8",
+        "research_relation": "Byte-identical to the comparison revision."
+      },
+      {
+        "path": "src/hyvideo/modules/activation_layers.py",
+        "reference_git_blob": "f8774c26ceef6081482ca0dbbf930b207d4ac03b",
+        "research_release_0_2_0_sha256": "1e509b5e5f9527d199d6f0206f452e56fdb1bd25ce3ccc06fb47f3a16060ca39",
+        "research_relation": "Byte-identical to the comparison revision."
+      },
+      {
+        "path": "src/hyvideo/modules/attenion.py",
+        "reference_git_blob": "44548793709ce8595e8635938f5edddcf6b328a7",
+        "research_release_0_2_0_sha256": "24031b0c1e7e98e2c2a63243caca85f7c4aef121b40dc7003bd07ae8736ab909",
+        "research_relation": "Changes include the attention function."
+      },
+      {
+        "path": "src/hyvideo/modules/embed_layers.py",
+        "reference_git_blob": "3d65ed1a43e9c20219a19a90d1ffa84a765a1872",
+        "research_release_0_2_0_sha256": "24b21979b6e715adcbe7bfadf0bb6fdb30d8c999f41bc9364939e0e5c9c3913a",
+        "research_relation": "Different bytes; identical Python syntax tree."
+      },
+      {
+        "path": "src/hyvideo/modules/fp8_optimization.py",
+        "reference_git_blob": "b95c1f49bf78bda824b616ec7130eb8ff03ed09c",
+        "research_release_0_2_0_sha256": "0366e0ce92ef861be9f86b1bb17a2aa245f6c04202d0d55158bdb3c772b71c66",
+        "research_relation": "Changes include the FP8 linear forward path."
+      },
+      {
+        "path": "src/hyvideo/modules/mlp_layers.py",
+        "reference_git_blob": "24dd2d9b54fdcd52f6de1b1bfa02088c7230cbf2",
+        "research_release_0_2_0_sha256": "1bdc0d3810b2b24166c7b38794566e422901f6f19e853b6a2a92c334f98e82c3",
+        "research_relation": "Changes include the FinalLayer initializer."
+      },
+      {
+        "path": "src/hyvideo/modules/models.py",
+        "reference_git_blob": "646a42d03a35300cf3b3d57aa17b72278f20b3f2",
+        "research_release_0_2_0_sha256": "3572cb3ae95c982f5303c54df1c6f13347922fbd6c280993878c51a6038b987c",
+        "research_relation": "Changes include the double-stream, single-stream and transformer forward methods."
+      },
+      {
+        "path": "src/hyvideo/modules/modulate_layers.py",
+        "reference_git_blob": "93a57c6d2fdc0fca9bf44aeee6996bf1d8a05901",
+        "research_release_0_2_0_sha256": "f298b7786c1a00fdc7dfc8a6c220f9b9802c47d37005267fc31770d3df02a76a",
+        "research_relation": "Changes include the apply_gate function."
+      },
+      {
+        "path": "src/hyvideo/modules/norm_layers.py",
+        "reference_git_blob": "d8c73b1aef6b7b8ca4767c26c4f0bbc0365a122f",
+        "research_release_0_2_0_sha256": "e43953e83626d8372949fb272c3a1b2eee1bb000263fae5c18a3c107a72b6be8",
+        "research_relation": "Byte-identical to the comparison revision."
+      },
+      {
+        "path": "src/hyvideo/modules/posemb_layers.py",
+        "reference_git_blob": "dfce82c690540d17a55a51b7997ee7ceb0bdbf44",
+        "research_release_0_2_0_sha256": "c452ba552fb4b4d3d79f6d87378cd1aa3ea16ada437cba7b84d6e13495d79b73",
+        "research_relation": "Changes include the rotate_half and apply_rotary_emb functions."
+      },
+      {
+        "path": "src/hyvideo/modules/taylor_utils.py",
+        "reference_git_blob": null,
+        "research_release_0_2_0_sha256": "7734b618255afa22a2792fef0312dd238eb46226e21a4370c72795b4599a0373",
+        "research_relation": "Added after the initial Tencent import; two core functions trace to research DiT."
+      },
+      {
+        "path": "src/hyvideo/modules/token_refiner.py",
+        "reference_git_blob": "bf09278e4f792a5e0cb5c2383f317f5bdd302f01",
+        "research_release_0_2_0_sha256": "6b7b2bf5da90a188d4027b886666bf5d352f4a719701737161b20b5ec8eb101f",
+        "research_relation": "Changes include the SingleTokenRefiner forward method."
+      },
+      {
+        "path": "src/hyvideo/text_encoder/__init__.py",
+        "reference_git_blob": "494992baa20adf37559231c09d5fa8325c32b343",
+        "research_release_0_2_0_sha256": "fa6c1d9b786f675ac4ad8de2ff4103de2ada177c87f15e1bb681ee18f119fc43",
+        "research_relation": "Different bytes; identical Python syntax tree."
+      },
+      {
+        "path": "src/hyvideo/utils/__init__.py",
+        "reference_git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "research_release_0_2_0_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "research_relation": "Byte-identical to the comparison revision."
+      },
+      {
+        "path": "src/hyvideo/utils/data_utils.py",
+        "reference_git_blob": "583a90355f0e7ff1e25534de21bd5fb301e6934e",
+        "research_release_0_2_0_sha256": "d0ac181d117385f9cd599b8514db56ccc19db8763677d3f87d9f0d18995ff8d5",
+        "research_relation": "Byte-identical to the comparison revision."
+      },
+      {
+        "path": "src/hyvideo/utils/file_utils.py",
+        "reference_git_blob": "2ba36514534c65ddd3d95b26bc71076bfde7e53f",
+        "research_release_0_2_0_sha256": "35be5996519e7f141ac22e1af7860a4ef6a977566f70d63028dba0ddaf324cf3",
+        "research_relation": "Changes include the save_videos_grid function."
+      },
+      {
+        "path": "src/hyvideo/utils/helpers.py",
+        "reference_git_blob": "72ab8cb1feba4ce7782f1ea841fd42c71be7b0d1",
+        "research_release_0_2_0_sha256": "a0586c37b515bd3834491b352cdd7ea607ecfbc64efc7ea836bb3201419c5f6e",
+        "research_relation": "Different bytes; identical Python syntax tree."
+      },
+      {
+        "path": "src/hyvideo/utils/preprocess_text_encoder_tokenizer_utils.py",
+        "reference_git_blob": "2908eb29fe1cc9741b4000ace4cc01e91fc9037c",
+        "research_release_0_2_0_sha256": "d71de9ce4893a7fa811f57442934c77d96df06f985e69dd665ba0205420d0d8d",
+        "research_relation": "Changes include the preprocess_text_encoder_tokenizer function."
+      },
+      {
+        "path": "src/hyvideo/vae/__init__.py",
+        "reference_git_blob": "7a0d396252869166d984d49a801469e664247251",
+        "research_release_0_2_0_sha256": "884a609d4d8a9e708224b0901c16b1c8c9aa8d60e56fd1277690dd5df7e6b568",
+        "research_relation": "Different bytes; identical Python syntax tree."
+      },
+      {
+        "path": "src/hyvideo/vae/autoencoder_kl_causal_3d.py",
+        "reference_git_blob": "c98e41d9afc0d564920b9b8c36fadf7257db33fd",
+        "research_release_0_2_0_sha256": "af4677ca649356f07ea4b95032d795a4e64a43568649844b161280b1d4b66480",
+        "research_relation": "Different bytes; identical Python syntax tree."
+      },
+      {
+        "path": "src/hyvideo/vae/unet_causal_3d_blocks.py",
+        "reference_git_blob": "864f2b11065bbe1b097d48ab798966f444f5dc25",
+        "research_release_0_2_0_sha256": "3d629dc51908ae1a8a541469c26f840bb7c299cab27c140a52f3e6caca310d48",
+        "research_relation": "Different bytes; identical Python syntax tree."
+      },
+      {
+        "path": "src/hyvideo/vae/vae.py",
+        "reference_git_blob": "4002d1f7cf6dd0d3be56728038d9df3d92c0a184",
+        "research_release_0_2_0_sha256": "b0a6cb0344ef42760b35cae5af57ba9022631a55ec52108d660edd8ebe293461",
+        "research_relation": "Different bytes; identical Python syntax tree."
+      }
+    ]
+  },
+  "taylor_provenance": {
+    "file": "src/hyvideo/modules/taylor_utils.py",
+    "sha256": "7734b618255afa22a2792fef0312dd238eb46226e21a4370c72795b4599a0373",
+    "research_video_commit": "dcf02e368faddb2de6e1adf39f301533ae538240",
+    "research_video_blob": "f0eb2fe9abec03dcd139702a0433e17bd6fca2ad",
+    "research_dit_commit": "e107fef1ed27e590c39129c2f261a15502090656",
+    "public_dit_comparison": "19c6783800233df13bf0aa98195fb2ab3df75bf2",
+    "public_gpl_added": "f38c742e746c44a18dcf60cac37f8418105ae516",
+    "exact_external_import": null
+  }
+}

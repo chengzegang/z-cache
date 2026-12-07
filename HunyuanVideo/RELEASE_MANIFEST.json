@@ -1,0 +1,225 @@
+{
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "d6c92e0a6a34ef8e042665c1c66b57c8f9d2e355b8257818d46ec8e433b7add8"
+    },
+    {
+      "path": "LICENSE.txt",
+      "sha256": "860d4bf5d8a95634e1c6c0476378a3f8af70850554ee1e3e02b1e5527e2c4ada"
+    },
+    {
+      "path": "LICENSES/Apache-2.0.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "LICENSES/MIT-wrapper.txt",
+      "sha256": "0ffdf6234e416b38b6ebd7e08a028d446d510f0d9b3c445c9bfa27dfc0827c55"
+    },
+    {
+      "path": "LICENSES/TaylorSeer-root-GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "LICENSES/Tencent-Distribution-Notice.txt",
+      "sha256": "5a06a27710881aaf6fcc4011d49a0efa9504f6b79e66e994e809328b40a8705c"
+    },
+    {
+      "path": "Notice",
+      "sha256": "f76c920d1769d951112e221020ff06dfaf973f189f231240c70fdebf549786fc"
+    },
+    {
+      "path": "README.md",
+      "sha256": "5d3aebee63a327174149d2b66d0c635bdc566a7c6f733e28671644fff326433b"
+    },
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "sha256": "4e1d93a2bc15ff7424eaffaa2cf0e2f973cd5d8fa78e6aa97d1f5d9e34a133a7"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "b87746390a214f2b30c035c18dc7e54fdad0c3528223d095bbd854b797496dfd"
+    },
+    {
+      "path": "experiments/README.md",
+      "sha256": "b6e303764849ecced2d63607bd03bf3c4d6d9e3ce5dbee70de01a2f01ad14073"
+    },
+    {
+      "path": "experiments/gpu-smoke/README.md",
+      "sha256": "68d7b1015aa6f9bb9ceae0ada2c2c25de7556fe56a6dbf946f877f2a82f0dbb4"
+    },
+    {
+      "path": "experiments/gpu-smoke/requirements.txt",
+      "sha256": "adc911d8bfa691d1723233dd1e5a34bb3e38f8e5ec94e2284c8eef0d19b4fdb7"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "130a0cfaef9474f7d0d11ab9358c780a28b140bb73417d0ed386c852b8be1aeb"
+    },
+    {
+      "path": "requirements-reference.txt",
+      "sha256": "df96bb5c387e2214ea19f9f181e39fcf721166f9967437224497eea40153ad9c"
+    },
+    {
+      "path": "src/hyvideo/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/hyvideo/config.py",
+      "sha256": "4e91e6ffbe0cdd9d2e9b3a7ba48ed801ddbbb16474667be1dc32b8c5ff10e096"
+    },
+    {
+      "path": "src/hyvideo/constants.py",
+      "sha256": "b7dfddbb095ef45f0df46a3736415d0555a295874c07f28c1a1c918e70ea5bbb"
+    },
+    {
+      "path": "src/hyvideo/diffusion/__init__.py",
+      "sha256": "df19f6bed5f093702bd08db4b190590d9ec1a203bd9356cca5bda41763f5b61c"
+    },
+    {
+      "path": "src/hyvideo/diffusion/pipelines/__init__.py",
+      "sha256": "96bc0a7cf6c4f50dc58d8cf48aace247dcec03cece554b204cbf7ae599a6557e"
+    },
+    {
+      "path": "src/hyvideo/diffusion/pipelines/pipeline_hunyuan_video.py",
+      "sha256": "d595122de05bdda446b8a3c65c2357ade0f96c96e60bd2c79e5237ba2b3bceb5"
+    },
+    {
+      "path": "src/hyvideo/diffusion/schedulers/__init__.py",
+      "sha256": "ac8ac01ae2bba3cdab3bc369607713a33ecb0f14cb8ea2b99b892b5ab60ca1b2"
+    },
+    {
+      "path": "src/hyvideo/diffusion/schedulers/scheduling_flow_match_discrete.py",
+      "sha256": "130e96c04f283645c0dc6e6c5d26678f28d997ee0b1c383bfd1ec091e08732d8"
+    },
+    {
+      "path": "src/hyvideo/inference.py",
+      "sha256": "0033e048c84097003aa50eb1604f15bf5abcd53784cbaabe7cd80aa92c48e2ca"
+    },
+    {
+      "path": "src/hyvideo/modules/__init__.py",
+      "sha256": "2b29912a7c1981904c7e73b6cec5ff16c7a76a5c6554b66ef4b71d1d88ab4ff8"
+    },
+    {
+      "path": "src/hyvideo/modules/activation_layers.py",
+      "sha256": "1e509b5e5f9527d199d6f0206f452e56fdb1bd25ce3ccc06fb47f3a16060ca39"
+    },
+    {
+      "path": "src/hyvideo/modules/attenion.py",
+      "sha256": "89e4d3c32252b768e721c5dda2eef5d136bb564e31f09b90a45549d1ecbf7087"
+    },
+    {
+      "path": "src/hyvideo/modules/embed_layers.py",
+      "sha256": "d08a50a02399209ce5ee3c6069c93d04fcbc47aa7a3cd36b9c61a3560e0c947a"
+    },
+    {
+      "path": "src/hyvideo/modules/fp8_optimization.py",
+      "sha256": "531878b807ef68a4b56b6f199c97de39deb07e6190f4cc3c87e0e5d9988b1c53"
+    },
+    {
+      "path": "src/hyvideo/modules/mlp_layers.py",
+      "sha256": "b63420472322105598cc9d9aa10914d55e09ab97814d51d0790da41d737c0ba1"
+    },
+    {
+      "path": "src/hyvideo/modules/models.py",
+      "sha256": "b28067b56b10cf9bb7f2a08be653e07696c15b1d7b664b61144d7bbcb235c2c9"
+    },
+    {
+      "path": "src/hyvideo/modules/modulate_layers.py",
+      "sha256": "a3802d9cf039129af8114a842dd2af9fc43dc7952652e2d292016c66f7b0e800"
+    },
+    {
+      "path": "src/hyvideo/modules/norm_layers.py",
+      "sha256": "e43953e83626d8372949fb272c3a1b2eee1bb000263fae5c18a3c107a72b6be8"
+    },
+    {
+      "path": "src/hyvideo/modules/posemb_layers.py",
+      "sha256": "b8618a6754ed672362e1e08383f99bcfb93c2bc34796a5115ebf078238e4b6bb"
+    },
+    {
+      "path": "src/hyvideo/modules/taylor_utils.py",
+      "sha256": "30777ca0529a06977831c3fd189b66e56f7f09a39205ff90b0ce733a9a6ed161"
+    },
+    {
+      "path": "src/hyvideo/modules/token_refiner.py",
+      "sha256": "7bebc09416e6bfd520639deeba3028f94461f80e0f715e554a2364f6469d254c"
+    },
+    {
+      "path": "src/hyvideo/text_encoder/__init__.py",
+      "sha256": "d3f4bebac6c696ade803b9756e1410fa04b3f6ee5fafff64760d7a3109912263"
+    },
+    {
+      "path": "src/hyvideo/utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/hyvideo/utils/data_utils.py",
+      "sha256": "d0ac181d117385f9cd599b8514db56ccc19db8763677d3f87d9f0d18995ff8d5"
+    },
+    {
+      "path": "src/hyvideo/utils/file_utils.py",
+      "sha256": "d946926d6eb5658f92bed5543e51c1f09e3974f336e1228db04334a3fbcbbec3"
+    },
+    {
+      "path": "src/hyvideo/utils/helpers.py",
+      "sha256": "5a5df034b71327fa9a7f251b1e08686dfe03af35cee1d1d3f63a57fa6c94c92b"
+    },
+    {
+      "path": "src/hyvideo/utils/preprocess_text_encoder_tokenizer_utils.py",
+      "sha256": "bbd08b93097d863762ba4a50ff03b418d70c6de746cc5ac596f711dbe40d2ffa"
+    },
+    {
+      "path": "src/hyvideo/vae/__init__.py",
+      "sha256": "bdd8a88aa5d1b7ef38d3dd5b342075878d6b5ad8b81f8df62caa197e135e30c0"
+    },
+    {
+      "path": "src/hyvideo/vae/autoencoder_kl_causal_3d.py",
+      "sha256": "1c97d2c50d2ffd6f28e59829042fe3b0b9cbd9bf99c05bfc8ac5bbcf43d3100e"
+    },
+    {
+      "path": "src/hyvideo/vae/unet_causal_3d_blocks.py",
+      "sha256": "e212c4175817ddb394eb45b49b02186382f70af4d372173bef2f89b41ebb40a4"
+    },
+    {
+      "path": "src/hyvideo/vae/vae.py",
+      "sha256": "3398ac62d8a88d3594e354b169bcde0abe08e3a57fddb3ab0e4ecae24a6dd220"
+    },
+    {
+      "path": "src/zcache_hunyuanvideo/__init__.py",
+      "sha256": "9b4ccfa8391453e9ff09616a104efd5c5029152fb83ace9c3c1b621ae173d86c"
+    },
+    {
+      "path": "src/zcache_hunyuanvideo/__main__.py",
+      "sha256": "3f7854493ac77650d046d041c7ab4a995143eeda5412e0207997a32079b228f3"
+    },
+    {
+      "path": "src/zcache_hunyuanvideo/cli.py",
+      "sha256": "ad7b36c9978a873b634dc7638b5076f222c371c40495b04c876dff5303be485d"
+    },
+    {
+      "path": "src/zcache_hunyuanvideo/fusion_weights.py",
+      "sha256": "da4503c43489b01188bfd323ebd871a7b2f703e522c3786fe65b03e9c148a848"
+    },
+    {
+      "path": "src/zcache_hunyuanvideo/observation.py",
+      "sha256": "64627e8c80ee54741bdde47f3c8a975c5ee7791a68abaf7649279a8580e39194"
+    },
+    {
+      "path": "tests/test_fusion_contract.py",
+      "sha256": "a557cb7a52d039ef827c7eb292d93ac0db60e17a8c7d79b3775a1cf84786ee72"
+    },
+    {
+      "path": "tests/test_public_runner.py",
+      "sha256": "cc59f16f9726cf00f5afe4cf0884558b0e0f36c57794668b98e3e6c32d3cd1b7"
+    },
+    {
+      "path": "uv.lock",
+      "sha256": "7b8ed7e8f470cd56890d9e2c646cd8251215af0c59c687d1005e463e6b072bbf"
+    }
+  ],
+  "model": "HunyuanVideo",
+  "package": "zcache-hunyuanvideo",
+  "repository_release": "0.6.4",
+  "schema": "zcache.model-release.v1",
+  "version": "0.2.1"
+}

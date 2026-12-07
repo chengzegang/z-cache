@@ -1,0 +1,181 @@
+{
+  "source_stage_sha256": "2356b43081e049f291b2cede65113d6f30ebe6590cf9dc4d5cff2444db48f9dc",
+  "source_commit": "5f65df0da052f66107b98dcfed47acae23b0ce23",
+  "source_files": [
+    {
+      "path": "src/zcache_flux/__init__.py",
+      "sha256": "16f57d0a10f60948be88a761f6595081825d71a250b7ffeca5e389b49f22cb5d"
+    },
+    {
+      "path": "src/zcache_flux/artifacts.py",
+      "sha256": "6211f91ff228e93a120db37087608231ed239c7972bea5afa60556907bb62636"
+    },
+    {
+      "path": "src/zcache_flux/diffusers_runtime.py",
+      "sha256": "518aea42f337e4bd4e9e589ed9c0765b36c991db3c70cffd43010e2dd9b87d95"
+    },
+    {
+      "path": "src/zcache_flux/endpoint.py",
+      "sha256": "e82fbb5c3b595145d8553f36f8b3ee00b6a9be7c2f24da803ac10f0dd5153893"
+    },
+    {
+      "path": "src/zcache_flux/hooks.py",
+      "sha256": "a40a22ff9811e362a87286dc8fccacbf315a726d3dedd687afc9459e2508be0f"
+    },
+    {
+      "path": "src/zcache_flux/runtime.py",
+      "sha256": "33c7753f95d4e5db7131297269ea258a7cd6d598cc7f23772a1bb58b97931fe1"
+    },
+    {
+      "path": "src/zcache_flux/schedules.py",
+      "sha256": "ab8df50d06914713b2403d827d3712cac4e8023427c6966946a2368acfc5e074"
+    },
+    {
+      "path": "src/zcache_flux/taylor.py",
+      "sha256": "d28115300fa931a740e416c0c943fc303cc811ead0ca1d0cffb86ed9b0ad9075"
+    },
+    {
+      "path": "src/zcache_flux/types.py",
+      "sha256": "e4ec20601562d0e4d6d1cfb7c669697ed11eaaa7ec1c9d5f22075235ed6bd8aa"
+    },
+    {
+      "path": "tests/test_artifacts.py",
+      "sha256": "b04cf02c88eaf8188e9030b0b2ef1fcdd6dd22a32eefea643c169e961b22fb42"
+    },
+    {
+      "path": "tests/test_endpoint.py",
+      "sha256": "077520d1283c259a6e88de68b365dcd609650654684b5dfdbc1d8abb55cd8ce2"
+    },
+    {
+      "path": "tests/test_hooks.py",
+      "sha256": "c1f37ea34be9cc2a0fe539d32fe93f9744522ae529de0b46a51be5b93dce5ef2"
+    },
+    {
+      "path": "tests/test_runtime.py",
+      "sha256": "d68143820c701a4492567d8f319051d6432d5a5af80abee4e9e4675a059cccde"
+    },
+    {
+      "path": "tests/test_schedules.py",
+      "sha256": "7f7f1924fd01dd8a18a7ddee2f8c2771015ad7fe033f33d87b8f86a4d13bc8fc"
+    },
+    {
+      "path": "tests/test_taylor.py",
+      "sha256": "1222b4c269d1ba966631b0c1045f4213cd8f04ac9fcde39ebbc29cb141e2fb30"
+    },
+    {
+      "path": "tests/test_tiny_diffusers_optional.py",
+      "sha256": "838cea40a7b1271d9dc15cfffb02522187adf4925b9b14f1d1ab2b2cdff436b5"
+    },
+    {
+      "path": "tests/fixtures/golden_flux_contract.json",
+      "sha256": "65c3a8aa3555378ba5533b21a128939541508c8365848a527a985432d1c054ea"
+    }
+  ],
+  "release_changes": [
+    {
+      "path": "src/zcache_flux/cli.py",
+      "changes": [
+        "Expose four named fusion policies through the public CLI and runtime; validate selection before inference and verify real hook/receipt propagation. Preserve the existing formulas, first-order default and sampling schedules.",
+        "Expose the final FULL switch on sample and compare, use it in the dry-run schedule and record the selected policy per arm."
+      ],
+      "sha256": "5ae88d78fd35077460624a1c7cb818df716f5138ebb6cfe39958a7bf49e31f7e"
+    },
+    {
+      "path": "src/zcache_flux/diffusers_runtime.py",
+      "changes": [
+        "Expose four named fusion policies through the public CLI and runtime; validate selection before inference and verify real hook/receipt propagation. Preserve the existing formulas, first-order default and sampling schedules.",
+        "Protect each installed bank throughout setup and sampling and unwind in reverse installation order.",
+        "Use the selected terminal policy to build the live schedule and detect a conflict with a supplied frozen trace before changing runtime state.",
+        "Document changes to the Diffusers FluxPipeline workflow and retain its copyright notice."
+      ],
+      "sha256": "08fa442ab54c9c66b1b4ede379ba50078696d8988c0a727e58ce3b3fad8a1d42"
+    },
+    {
+      "path": "src/zcache_flux/hooks.py",
+      "sha256": "1531791f582e82110194fd459e9693c3b810f23fcb0706cdbf467627ed9232ef",
+      "changes": [
+        "Rename the linear fusion mode label in defaults, dispatch, or tests; preserve the fusion formula and schedule.",
+        "Expose four named fusion policies through the public CLI and runtime; validate selection before inference and verify real hook/receipt propagation. Preserve the existing formulas, first-order default and sampling schedules.",
+        "Release Taylor factors and cached root policy inputs on uninstall, and keep detached hook wrappers from retaining their bank.",
+        "Add a file-level modification notice distinguishing the FLUX block adaptations from the research Taylor kernel.",
+        "Clarify the combined work's GPLv3 distribution terms and date in the file notice."
+      ]
+    },
+    {
+      "path": "src/zcache_flux/runtime.py",
+      "sha256": "95a1c96234fb94b449e4e94df0310a6993450557bc624fb42182c19e05af3ddf",
+      "changes": [
+        "Rename the linear fusion mode label in defaults, dispatch, or tests; preserve the fusion formula and schedule.",
+        "Expose four named fusion policies through the public CLI and runtime; validate selection before inference and verify real hook/receipt propagation. Preserve the existing formulas, first-order default and sampling schedules."
+      ]
+    },
+    {
+      "path": "src/zcache_flux/schedules.py",
+      "changes": [
+        "Promote the final predicted or reused step on request while retaining the original decisions and digests for natural anchors and defaults."
+      ],
+      "sha256": "c0cb99b348a4f12f56e6b743e0300ef7f27b1391edb3399b7af393a9c1f9b615"
+    },
+    {
+      "path": "src/zcache_flux/taylor.py",
+      "sha256": "66a266c8737f93e6a2a8a5dc31f9d3b902b00889fbcc669d6d3854f20fe6e250",
+      "changes": [
+        "Rename the linear fusion mode label in defaults, dispatch, or tests; preserve the fusion formula and schedule.",
+        "Expose four named fusion policies through the public CLI and runtime; validate selection before inference and verify real hook/receipt propagation. Preserve the existing formulas, first-order default and sampling schedules.",
+        "Add a file-level modification notice for the research Taylor routines and their mixed DiT/FLUX source history.",
+        "Clarify the combined work's GPLv3 distribution terms and date in the file notice."
+      ]
+    },
+    {
+      "path": "src/zcache_flux/types.py",
+      "sha256": "c42226849843048108cfe5b23662c7904cde798aa82e3e3317208b5b116761de",
+      "changes": [
+        "Rename the linear fusion mode label in defaults, dispatch, or tests; preserve the fusion formula and schedule.",
+        "Expose four named fusion policies through the public CLI and runtime; validate selection before inference and verify real hook/receipt propagation. Preserve the existing formulas, first-order default and sampling schedules.",
+        "Add a default-off boolean final-step policy to MethodConfig."
+      ]
+    },
+    {
+      "path": "tests/test_cli.py",
+      "changes": [
+        "Expose four named fusion policies through the public CLI and runtime; validate selection before inference and verify real hook/receipt propagation. Preserve the existing formulas, first-order default and sampling schedules.",
+        "Exercise both switch spellings and commands, matched arm receipts, primary counts and tail replay."
+      ],
+      "sha256": "27bd3fba9a8c3af6efb53cba9bfe49630a886d927d854f9b6aeb065036c8bb4a"
+    },
+    {
+      "path": "tests/test_endpoint.py",
+      "sha256": "0745bced31f1193dd03530a720c81074997fb9ea91784b91778f477c366e7922",
+      "changes": [
+        "Rename the linear fusion mode label in defaults, dispatch, or tests; preserve the fusion formula and schedule."
+      ]
+    },
+    {
+      "path": "tests/test_hooks.py",
+      "changes": [
+        "Expose four named fusion policies through the public CLI and runtime; validate selection before inference and verify real hook/receipt propagation. Preserve the existing formulas, first-order default and sampling schedules.",
+        "Check prompt release of generation state, idempotent teardown, interrupted registration and clean setup and execution failure paths.",
+        "Exercise the optional terminal anchor through the real adapter, loop and feature hooks, and check frozen-trace conflicts."
+      ],
+      "sha256": "f395e7d9173e2f5d8e86cadc88542347ee25715ced441d37fb58db41e659b7f4"
+    },
+    {
+      "path": "tests/test_schedules.py",
+      "changes": [
+        "Verify cached terminal actions are promoted and that natural or threshold-driven FULL anchors retain their original reasons and digests."
+      ],
+      "sha256": "5108f360837f155266a81afc61d0a5c6b0ba49a5dfb83520dbaaf5dc71592aea"
+    },
+    {
+      "path": "tests/test_taylor.py",
+      "sha256": "3d40f01281ea73f62f6e72b2b411063d9e3994adf3bceb9b93e8ac8ea82cabe1",
+      "changes": [
+        "Rename the linear fusion mode label in defaults, dispatch, or tests; preserve the fusion formula and schedule."
+      ]
+    }
+  ],
+  "hash_semantics": {
+    "source_files": "Hashes of files from the original sealed research source; never refreshed.",
+    "release_changes": "Hashes of the current adapted release files; RELEASE_MANIFEST covers every packaged file."
+  }
+}

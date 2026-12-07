@@ -1,0 +1,15 @@
+Z-Cache source distribution
+
+The three backend directories have their own license files and notices.
+
+FLUX/                     GPL version 3 for the combined FLUX program.
+                          Preserve the included MIT and Apache-2.0 notices.
+DiT/                      See DiT/THIRD_PARTY_NOTICES.md for the Meta
+                          CC BY-NC 4.0 terms, TaylorSeer GPLv3 and other
+                          component licenses.
+HunyuanVideo/             See HunyuanVideo/LICENSE.txt, HunyuanVideo/Notice
+                          and HunyuanVideo/THIRD_PARTY_NOTICES.md for Tencent
+                          territory restrictions and file-specific licenses.
+
+LICENSES/MIT-original.txt preserves the MIT notice for the original
+repository scaffolding. Model weights are governed by their own terms.
