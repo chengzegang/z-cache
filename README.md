@@ -78,14 +78,14 @@ Source collection 0.6.4 contains FLUX 0.3.4, DiT 0.2.3 and HunyuanVideo 0.2.1. T
 ## Citation
 
 ```bibtex
-@inproceedings{cheng2026zcache,
-  title     = {{Z-Cache}: Accelerating Diffusion Transformers via Self-Reflection},
-  author    = {Cheng, Zegang and Wang, Zhikai and Liu, Jiacheng and Tu, Xiaobing
-               and Zou, Chang and Chen, Junjie and Ma, Yue and Ma, Zhiyuan
-               and Ren, Jinkui and Zou, Likai and Zhang, Linfeng},
-  booktitle = {Advances in Neural Information Processing Systems},
-  year      = {2026},
-  url       = {https://arxiv.org/abs/2611.01846}
+@misc{cheng2026zcacheacceleratingdiffusiontransformers,
+      title={Z-Cache: Accelerating Diffusion Transformers via Self-Reflection},
+      author={Zegang Cheng and Zhikai Wang and Jiacheng Liu and Xiaobing Tu and Chang Zou and Junjie Chen and Yue Ma and Zhiyuan Ma and Jinkui Ren and Likai Zou and Linfeng Zhang},
+      year={2026},
+      eprint={2611.01846},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2611.01846},
 }
 ```
 
